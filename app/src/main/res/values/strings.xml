@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Attendance Manager</string>
+    <string name="login_title">Teacher Login</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_link">Create new account</string>
+    <string name="register_title">Teacher Registration</string>
+    <string name="register_button">Register</string>
+    <string name="name_hint">Full Name</string>
+
+    <string name="dashboard_title">Dashboard</string>
+    <string name="mark_attendance">Mark Attendance</string>
+    <string name="manage_data">Manage Classes &amp; Students</string>
+    <string name="view_reports">View Reports</string>
+    <string name="logout">Logout</string>
+
+    <string name="select_class">Select Class</string>
+    <string name="select_batch">Select Batch</string>
+    <string name="select_subject">Select Subject</string>
+    <string name="select_type">Session Type</string>
+    <string name="theory">Theory</string>
+    <string name="practical">Practical</string>
+
+    <string name="save_attendance">Save Attendance</string>
+    <string name="present">Present</string>
+    <string name="absent">Absent</string>
+    <string name="late">Late</string>
+    <string name="excused">Excused</string>
+</resources>

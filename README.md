@@ -20,6 +20,9 @@ This is a standard Android Project structure. To run this application:
 ## Features
 *   **Teacher Login/Signup:** Secure Firebase Authentication.
 *   **Manage Data:** Add Classes, Batches, Subjects, and Students.
+    *   **Bulk Import:** Import students from an Excel file (`.xlsx`).
+        *   Format: `Student Name | Roll No | Class Name | Batch Name`
+        *   (Row 1 is assumed to be a header and is skipped).
 *   **Mark Attendance:** Select Class/Batch -> List Students -> Mark Present/Absent -> Save.
 *   **Cloud Sync:** All data is stored in Firestore, accessible across devices logged in with the same account (or if shared data model is implemented).
 

@@ -9,6 +9,15 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
+        <!-- IMPORT EXCEL -->
+        <Button
+            android:id="@+id/importExcelBtn"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Import Students via Excel"
+            android:backgroundTint="@color/teal_700"
+            android:layout_marginBottom="24dp"/>
+
         <!-- ADD CLASS -->
         <TextView
             android:layout_width="wrap_content"
